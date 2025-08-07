@@ -1,0 +1,25 @@
+# Vivado build and log files
+*.jou
+*.log
+*.str
+*.pb
+*.bit
+*.bin
+*.mmi
+*.prj
+*.wdb
+*.xml
+
+# Vivado generated folders
+.cache/
+.hw/
+.ip_user_files/
+.sim/
+.webtalk/
+.xsim/
+.runs/
+
+# Other temporary or backup files
+*.backup
+*.orig
+*.tmp
